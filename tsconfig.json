@@ -1,4 +1,4 @@
-{
+﻿{
   "compilerOptions": {
     "target": "ES2022",
     "module": "ES2022",
@@ -7,7 +7,9 @@
     "outDir": "dist",
     "strict": true,
     "declaration": true,
+    "resolveJsonModule": true,
     "forceConsistentCasingInFileNames": true,
     "types": ["node"]
-  }
+  },
+  "include": ["src/**/*.ts"]
 }

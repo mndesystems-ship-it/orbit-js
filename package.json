@@ -1,19 +1,16 @@
-{
+﻿{
   "name": "@mnde/orbit-validator",
   "version": "1.0.0",
-  "description": "Orbit Protocol v1.0 reference validator (JavaScript)",
+  "description": "Separated Preflight, Orbit, and integration stack",
   "type": "module",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "files": [
     "dist"
   ],
-  "bin": {
-    "orbit": "dist/cli/orbit.js"
-  },
   "scripts": {
     "build": "tsc",
-    "test": "node dist/test.js"
+    "test": "node --test dist/tests/*.test.js"
   },
   "license": "MIT",
   "devDependencies": {
